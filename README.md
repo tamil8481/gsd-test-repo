@@ -1,1 +1,1 @@
-# Testing GitSmart Docs webhook
+# GitSmart Docs webhook
